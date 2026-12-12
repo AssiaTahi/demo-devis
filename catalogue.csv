@@ -1,0 +1,9 @@
+code;designation;unite;prix_ht;mots_cles
+PEINT-MUR;Peinture murs (2 couches, fournitures comprises);m2;24.00;murs|mur
+PEINT-PLAF;Peinture plafond (2 couches);m2;28.00;plafond
+CARR-DEPOSE;Dépose ancien carrelage et évacuation;m2;18.00;enlever le carrelage|retirer le carrelage|dépose|ancien carrelage
+CARR-POSE;Pose carrelage sol (hors fourniture);m2;45.00;poser du carrelage|pose de carrelage|carrelage neuf|carreler
+PARQ-POSE;Pose parquet flottant (hors fourniture);m2;32.00;parquet
+PLINTHE;Pose plinthes;ml;12.00;plinthe|plinthes
+PRISE;Ajout prise électrique;u;85.00;prise|prises
+DEPLACEMENT;Forfait déplacement et protection du chantier;forfait;60.00;
